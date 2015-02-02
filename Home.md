@@ -45,5 +45,6 @@ In Git 2.0, Git will default to the more conservative 'simple' behavior, which o
 
 See 'git help config' and search for 'push.default' for further information. (the 'simple' mode was introduced in Git 1.7.11. Use the similar mode 'current' instead of 'simple' if you sometimes use older versions of Git)
 
-**Username for 'https://github.com': huxiaori** \n
+**Username for 'https://github.com': huxiaori**
+
 **Password for 'https://huxiaori@github.com':** Counting objects: 4, done. Delta compression using up to 4 threads. Compressing objects: 100% (2/2), done. Writing objects: 100% (3/3), 285 bytes | 0 bytes/s, done. Total 3 (delta 0), reused 0 (delta 0) To https://github.com/huxiaori/appSec.git c13330c..081e2bd master -> master
