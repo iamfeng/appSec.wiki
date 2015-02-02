@@ -8,11 +8,11 @@ Run 'git help git' to display the help index. Run 'git help ' to display help fo
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase $ **git clone https://github.com/iamfeng/appSec** Cloning into 'appSec'... remote: Counting objects: 3, done. remote: Total 3 (delta 0), reused 3 (delta 0) Unpacking objects: 100% (3/3), done. Checking connectivity... done.
 
-xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase $ **ls**AppTest appSec
+xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase $ **ls** AppTest appSec
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase $**cd appSec/**
 
-xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master) $ ls README.md
+xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master) $ **ls README.md**
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master) $ **vim xiaorhu.txt**
 
@@ -25,7 +25,7 @@ nothing added to commit but untracked files present (use "git add" to track)
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master) $** git add xiaorhu.txt**
 
-xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master) $ **git commit -am "xiaori commit a file"** [master 081e2bd] xiaori commit a file 1 file changed, 1 insertion(+) create mode 100644 xiaorhu.txt
+xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master) $**git commit -am "xiaori commit a file"** [master 081e2bd] xiaori commit a file 1 file changed, 1 insertion(+) create mode 100644 xiaorhu.txt
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master) $ git status On branch master Your branch is ahead of 'origin/master' by 1 commit. (use "git push" to publish your local commits)
 
@@ -45,4 +45,5 @@ In Git 2.0, Git will default to the more conservative 'simple' behavior, which o
 
 See 'git help config' and search for 'push.default' for further information. (the 'simple' mode was introduced in Git 1.7.11. Use the similar mode 'current' instead of 'simple' if you sometimes use older versions of Git)
 
-**Username for 'https://github.com': huxiaori Password for 'https://huxiaori@github.com': **Counting objects: 4, done. Delta compression using up to 4 threads. Compressing objects: 100% (2/2), done. Writing objects: 100% (3/3), 285 bytes | 0 bytes/s, done. Total 3 (delta 0), reused 0 (delta 0) To https://github.com/huxiaori/appSec.git c13330c..081e2bd master -> master
+**Username for 'https://github.com': huxiaori** 
+**Password for 'https://huxiaori@github.com': **Counting objects: 4, done. Delta compression using up to 4 threads. Compressing objects: 100% (2/2), done. Writing objects: 100% (3/3), 285 bytes | 0 bytes/s, done. Total 3 (delta 0), reused 0 (delta 0) To https://github.com/huxiaori/appSec.git c13330c..081e2bd master -> master
